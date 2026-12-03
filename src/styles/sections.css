@@ -21,7 +21,7 @@
 .status-dot, .stack-dot { width: 7px; height: 7px; border-radius: 50%; background: #38a169; box-shadow: 0 0 0 4px rgba(56,161,105,.12); }
 .hero-intro { margin: 28px 0 7px; color: var(--muted); font-size: 1.05rem; }
 .hero-name { max-width: 100%; }
-.hero-copy h1 { max-width: 650px; margin: 0 0 14px; color: var(--navy); font-size: clamp(2.5rem, 4.5vw, 3.8rem); line-height: 1.15; overflow-wrap: anywhere; }
+.hero-copy h1 { max-width: 650px; margin: 0 0 14px; color: var(--navy); font-size: clamp(2.5rem, 4.5vw, 3.8rem); line-height: 1.15; overflow-wrap: normal; word-break: normal; hyphens: none; }
 .hero-copy h1 span { color: var(--blue); }
 .hero-copy h2 { max-width: 610px; margin-bottom: 17px; color: #52627a; font-size: clamp(1.15rem, 2.2vw, 1.5rem); font-weight: 600; line-height: 1.5; letter-spacing: -.025em; }
 .hero-copy h2 span { color: var(--blue); }
@@ -151,4 +151,4 @@
 .contact-details a > svg:last-child { margin-left: auto; }
 .not-found { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 100vh; width: min(650px, calc(100% - 40px)); margin: auto; }
 .not-found h1 { margin: 14px 0; color: var(--navy); font-size: 3rem; }
-.hero-copy h1 .typewriter-text { text-wrap: nowrap; }
+.hero-copy h1 .typewriter-text { text-wrap: wrap; white-space: normal; overflow-wrap: normal; word-break: normal; hyphens: none; }
